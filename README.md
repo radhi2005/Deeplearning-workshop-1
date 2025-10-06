@@ -1,4 +1,4 @@
-## Workshop:Binary Classification with Neural Networks on the Census Income Dataset
+## DeepLearning Workshop 1:Binary Classification with Neural Networks on the Census Income Dataset
 ## Name:RADHIMEENA M
 ## Reg num:212223040159
 ## Aim:
